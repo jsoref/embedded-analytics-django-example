@@ -6,7 +6,7 @@ This repository is an example of importing a JS module from a [Observable Cloud]
 
 The repository uses Observable Cloud's *signed URLs* feature, which enables secure embedding for private data apps. In this example the data app is public, for demonstration purposes.
 
-The entry point for embedding is in the `index` function in [`charts/views.py`][views]. It generates a signed URL containg a JWT generated with [`PyJWT`](https://pypi.org/project/PyJWT/). Then it renders a Jinja template including that URL to send to the browser:
+The entry point for embedding is in the `index` function in [`charts/views.py`][views]. It generates a signed URL containing a JWT generated with [`PyJWT`](https://pypi.org/project/PyJWT/). Then it renders a Jinja template including that URL to send to the browser:
 
 [views]: https://github.com/observablehq/embedded-analytics-django-example/blob/main/charts/views.py
 
